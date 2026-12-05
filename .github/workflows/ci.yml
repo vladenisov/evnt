@@ -43,7 +43,7 @@ jobs:
 
     # The sealed-box interop tests run the served /e.js under Node. With CI
     # set they fail, not skip, when Node is missing.
-    - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
       with:
         node-version-file: frontend/.node-version
 
@@ -143,7 +143,7 @@ jobs:
 
     # vue-tsc's compiler hooks and Vitest's V8 coverage need Node.
     # Vite development and production builds run on Bun.
-    - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
       with:
         node-version-file: frontend/.node-version
 
