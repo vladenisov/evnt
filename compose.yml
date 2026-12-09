@@ -72,7 +72,7 @@ services:
 
   clickhouse:
     container_name: clickhouse
-    image: clickhouse/clickhouse-server:26.11.10.7-alpine
+    image: clickhouse/clickhouse-server:26.11.11.13-alpine
     environment:
     - "CLICKHOUSE_PASSWORD=password"
     ports:
